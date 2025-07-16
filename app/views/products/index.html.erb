@@ -15,7 +15,7 @@
       <tr>
         <td colspan="3">
           <div class="mt-8">
-            <%= link_to 'New product', 
+            <%= link_to 'New product',
                         new_product_path,
                         class: "inline rounded-lg py-3 px-5 bg-green-600
                                 text-white block font-medium" %>
@@ -29,7 +29,7 @@
         <tr class="<%= cycle('bg-green-50', 'bg-white') %>">
 
           <td class="px-2 py-3">
-            <%= image_tag(product.image_url, class: 'w-40') %>
+            <%= image_tag(product.image_url, class: 'w-24 h-auto') %>
           </td>
 
           <td>
@@ -43,7 +43,7 @@
           <td class="px-3">
             <ul>
               <li>
-                <%= link_to 'Show', 
+                <%= link_to 'Show',
                              product,
                              class: 'hover:underline' %>
               </li>
