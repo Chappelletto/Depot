@@ -52,6 +52,7 @@ group :development, :test do
   gem "debug", platforms: %i[mri windows]
   gem "pry-rails"
   gem "pry-byebug"
+  gem "active_model_serializers"
 end
 
 group :development do
