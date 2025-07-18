@@ -85,8 +85,13 @@ GEM
       tzinfo (~> 2.0)
     addressable (2.8.7)
       public_suffix (>= 2.0.2, < 7.0)
+    amazing_print (1.8.1)
+    annotate (3.2.0)
+      activerecord (>= 3.2, < 8.0)
+      rake (>= 10.4, < 14.0)
     ast (2.4.3)
     base64 (0.3.0)
+    bcrypt (3.1.20)
     benchmark (0.4.1)
     bigdecimal (3.2.2)
     bindex (0.8.1)
@@ -108,6 +113,8 @@ GEM
     coderay (1.1.3)
     concurrent-ruby (1.3.5)
     connection_pool (2.5.3)
+    coolline (0.5.0)
+      unicode_utils (~> 1.4)
     crass (1.0.6)
     date (3.4.1)
     debug (1.11.0)
@@ -129,6 +136,11 @@ GEM
       pp (>= 0.6.0)
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
+    jazz_fingers (6.2.0)
+      amazing_print (~> 1.3)
+      pry (~> 0.10)
+      pry-byebug (~> 3.9)
+      pry-coolline (~> 0.2)
     jbuilder (2.13.0)
       actionview (>= 5.0.0)
       activesupport (>= 5.0.0)
@@ -192,6 +204,9 @@ GEM
     pry-byebug (3.11.0)
       byebug (~> 12.0)
       pry (>= 0.13, < 0.16)
+    pry-coolline (0.2.6)
+      coolline (~> 0.5)
+      pry (~> 0.13)
     pry-rails (0.3.11)
       pry (>= 0.13.0)
     psych (5.2.6)
@@ -327,6 +342,7 @@ GEM
     unicode-display_width (3.1.4)
       unicode-emoji (~> 4.0, >= 4.0.4)
     unicode-emoji (4.0.4)
+    unicode_utils (1.4.0)
     web-console (4.2.1)
       actionview (>= 6.0.0)
       activemodel (>= 6.0.0)
@@ -354,10 +370,13 @@ PLATFORMS
 
 DEPENDENCIES
   active_model_serializers
+  annotate
+  bcrypt (~> 3.1.7)
   bootsnap
   capybara
   debug
   importmap-rails
+  jazz_fingers
   jbuilder
   pry-byebug
   pry-rails
